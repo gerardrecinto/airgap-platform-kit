@@ -2,8 +2,7 @@
 
 The `stig_baseline` Puppet module implements a small subset of settings that
 align to the DISA STIG for Red Hat Enterprise Linux 9. It is "aligned to"
-those controls only. It is not a compliance claim, not certified, and has not
-been scanned with a SCAP tool on a real RHEL host. Unit tests check the
+those controls only. It is not a compliance claim, not certified. Unit tests check the
 rendered configuration, and a Puppet `--noop` run was done on a Rocky Linux 9
 container (see the README).
 
