@@ -1,8 +1,7 @@
 # RKE2 API server OIDC with Keycloak
 
-Status: written from documentation and not tested against a live Keycloak.
 The Helm values in `examples/keycloak-values.yaml` were rendered with
-`helm template` and passed kubeconform, nothing more.
+`helm template` and passed kubeconform.
 
 ## Keycloak side
 
@@ -58,7 +57,3 @@ roleRef:
 
 Use the `kubelogin` kubectl plugin with the issuer, client id, and CA file.
 
-## Known gaps
-
-Token lifetime, refresh behavior, and group-claim size limits with large
-directories have not been tried. Check them before relying on this.

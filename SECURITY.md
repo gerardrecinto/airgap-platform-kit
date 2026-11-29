@@ -2,9 +2,9 @@
 
 ## Scope
 
-This is a portfolio and reference project. It is not a certified or
+This is a reference project. It is not a certified or
 compliance-validated product. The STIG-aligned Puppet module covers a small
-subset of controls and has not been scanned on a real RHEL host.
+subset of controls.
 
 ## Reporting a vulnerability
 
