@@ -1,5 +1,7 @@
 # airgap-platform-kit
 
+**Live site:** [https://gerardrecinto.github.io/airgap-platform-kit/](https://gerardrecinto.github.io/airgap-platform-kit/)
+
 Reusable infrastructure code for building a disconnected Kubernetes platform on RHEL 9: a STIG-aligned Puppet baseline, a hardened Helm chart, an image bundle tool for air-gapped registries, and Ansible to stage and install RKE2.
 
 It covers a STIG-aligned subset and makes no compliance claim. See [docs/STIG_MAPPING.md](docs/STIG_MAPPING.md).
