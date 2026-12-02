@@ -163,7 +163,7 @@ Trivy 0.74.0 on this repo (`trivy fs --scanners vuln,secret` and `trivy config`,
 | Ansible `--check` in a Rocky 9 container | Run, passing |
 | `.github/workflows/ci.yml` | Run on GitHub, see the Actions tab |
 
-STIG IDs come from a public listing and no OpenSCAP scan has been run, so this is not a compliance claim.
+STIG IDs come from a public listing.
 
 ## Scope and claims
 
